@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Advice App</title>
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+    <link
+      href="https://api.mapbox.com/mapbox-gl-js/v3.17.0/mapbox-gl.css"
+      rel="stylesheet"
+    />
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.17.0/mapbox-gl.js"></script>
+</head>
+<body>
+
+    <section class="weather-container">
+        <div class="weather-header">
+            <div class="weather-logo">
+                <img src="images/logo/Maxelo-Logo.svg" alt="">
+            </div>
+
+            <div class="weather-search">
+                <div class="search-icon">
+                    <img src="images/Icons/mix-icons/blue/search.svg" alt="">
+                </div>
+                <div class="input-search">
+                    <input type="text" placeholder="Search weather here...">
+                </div>
+            </div>
+
+            <div class="weather-location">
+                <div class="location-icon">
+                    <img src="images/Icons/Menu-icons/location-bold_1.svg" alt="">
+                </div>
+                <div class="weather-details">
+                    <p class="w-place">Giyani</p>
+                    <p class="w-date">Thursday, 28 May</p>
+                </div>
+                <div class="weather-time">
+                    <p class="w-time">10:26</p>
+                </div>
+            </div>
+
+            <div class="Weather-profile" data-nav="profile">
+                <img src="images/Images/profile.jpg" alt="">
+            </div>
+        </div>
+
+
+
+        <div class="Combine-weather">
+            <div class="weather-wrapper">
+                <div class="weather-sidebar">
+                    <div class="w-icons">
+                        <img class="home-bar" data-nav="home" src="images/Icons/Menu-icons/home.svg" alt="">
+                    </div>
+                    <div class="w-icon">
+                        <img class="location-bar" data-nav="location" src="images/Icons/Menu-icons/location.svg" alt="">
+                    </div>
+                    <div class="w-icon">
+                        <img class="details-bar" data-nav="details" src="images/Icons/Menu-icons/details.svg" alt="">
+                    </div>
+                    <div class="w-icon">
+                        <img class="Fav-bar" data-nav="fav" src="images/Icons/Menu-icons/favo.svg" alt="">
+                    </div>
+                    <div class="w-icon">
+                        <img class="setting-bar" data-nav="setting" src="images/Icons/Menu-icons/setting.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="weather-refresh">
+                    <img src="images/Icons/mix-icons/blue/refresh.svg" alt="">
+                </div>
+            </div>
+
+            <!---->
+            <div id="overlayCard" class="overlay-card"></div>
+            <!---->
+
+            <!---->
+            <div id="weatherDisplay" class="weather-display">
+                <div class="weather-cards">
+                    <div class="weather-top">
+                        <div class="maxelo-details">
+                            <div class="maxelo-group-one">
+                                <img
+                                    class="weather-icons-change"
+                                    src="images/Icons/weather-icons/partly-cloudy.svg"
+                                    alt="Weather Icon"
+                                />
+                                <h2 class="maxelo-header">16 ℃</h2>
+                            </div>
+                            <div class="maxelo-group-two">
+                                <p class="maxelo-info">20 ° / 6 °</p>
+                                <p class="maxelo-vito">Partly cloudly</p>
+                            </div>
+                        </div>
+                        <div class="wear-card">
+                            <p class="wear-header">
+                                Today's Recommendations
+                            </p>
+                            <div class="wear-icons">
+                                <div class="wear-umbrella">
+                                    <div class="wear-icon">
+                                        <img src="images/Icons/wear/Umbrella.png" alt="">
+                                    </div>
+                                    <div class="wear-info">
+                                        <p class="wear-heading">Umbrella</p>
+                                        <p class="wear-results">No need</p>
+                                    </div>
+                                </div>
+                                <div class="wear-umbrella">
+                                    <div class="wear-icon">
+                                        <img src="images/Icons/wear/Clothing.png" alt="">
+                                    </div>
+                                    <div class="wear-info">
+                                        <p class="wear-heading">Clothing</p>
+                                        <p class="wear-results">Light Jacket</p>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                   
+
+                    
+                    <!---->
+                    <div class="weather-middle" id="hourlyForecast"></div>
+
+                    <!---->
+                    <div class="weather-bottom" id="weeklyForecast"></div>
+                    
+
+
+                <!--weather-right-card-->
+                <div class="weather-right-card">
+                    <div class="comfort-card">
+                        <div class="comfort-title">COMFORT LEVEL</div>
+                            <div class="comfort-content">
+                                <div class="humidity-section">
+                                    <div class="humidity-label">Humidity</div>
+
+                                    <div class="humidity-gauge">
+                                        <svg viewBox="0 0 120 120">
+                                            <circle class="gauge-bg" cx="60" cy="60" r="45"></circle>
+                                            <circle class="gauge-progress" cx="60" cy="60" r="45"></circle>
+                                        </svg>
+
+                                        <div class="humidity-value">59%</div>
+
+                                        <div class="gauge-scale">
+                                            <span>0</span>
+                                            <span>100</span>
+                                        </div>
+                                    </div>
+                                    <div class="border-bottom"></div>
+                                </div>
+
+                                <div class="weather-info">
+                                    <div class="feels-like">Feels like <span>7°</span></div>
+                                    <div class="uv-index">UV index <span>0</span> Low</div>
+                                </div>
+                        </div>
+                        
+                    </div>
+                    <!---->
+
+                    <div class="wind-card">
+                        <div class="comfort-title">WIND</div>
+                            <div class="comfort-content">
+                                <div class="humidity-section">
+                                    <div class="wind-image">
+                                        <img src="images/gif/Wind-square.gif" alt="">
+                                    </div>
+                                    <div class="border-bottom"></div>
+                                </div>
+
+                                <div class="weather-speed">
+                                    <div class="feels-like">Direction <span>South-west</span></div>
+                                    <div class="uv-index">Speed<span> 12-28 </span> </div>
+                                </div>
+                            </div>
+
+                    </div>
+
+                    <!---->      
+
+                    <div class="mapp-card">
+                            <div id="map"></div>
+                        <div class="map-icon">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <!---->
+        </div>
+  </section>
+    
+
+
+    <script defer src="map.js"></script>
+    <script src="config.js"></script>
+    <script src="weather.js"></script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

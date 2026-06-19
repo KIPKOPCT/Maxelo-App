@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 35.18 32.17">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="5.35" x2="35.18" y2="5.35" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff8fd"/>
+      <stop offset="1" stop-color="#f1f2f2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1.26" y1="14.69" x2="33.92" y2="14.69" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="7.94" y1="22.51" x2="27.24" y2="22.51" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="13.06" y1="30.73" x2="22.12" y2="30.73" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Weather_Icons" data-name="Weather Icons">
+    <g>
+      <path class="cls-4" d="M17.59,10.69C9.12,10.69,0,9.02,0,5.34S9.12,0,17.59,0s17.59,1.67,17.59,5.34-9.12,5.35-17.59,5.35ZM17.59,2C7.3,2,2,4.34,2,5.34s5.3,3.35,15.59,3.35,15.59-2.34,15.59-3.35-5.3-3.34-15.59-3.34Z"/>
+      <path class="cls-1" d="M31.92,12.07c-.28,1.16-5.31,3.25-14.33,3.25s-14.05-2.09-14.33-3.25H1.26c.15,3.6,8.53,5.25,16.33,5.25s16.18-1.65,16.33-5.25h-2Z"/>
+      <path class="cls-3" d="M25.09,20.88c-.74.51-3.32,1.26-7.5,1.26s-6.76-.75-7.5-1.26h-2.15c0,3.16,8.66,3.26,9.65,3.26s9.65-.1,9.65-3.26h-2.15Z"/>
+      <path class="cls-2" d="M20.12,29.3c0,.17-.81.87-2.53.87s-2.53-.7-2.53-.87h-2c0,1.64,1.95,2.87,4.53,2.87s4.53-1.23,4.53-2.87h-2Z"/>
+    </g>
+  </g>
+</svg>

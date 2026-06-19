@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 39.91 38.85">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: #fed200;
+      }
+
+      .cls-3 {
+        fill: #e3d6cf;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-5 {
+        fill: #e2dcd7;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="24.19" y1="30.06" x2="15.09" y2="8.36" gradientUnits="userSpaceOnUse">
+      <stop offset=".33" stop-color="#fed200"/>
+      <stop offset="1" stop-color="#f9ed32"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="3.49" y1="28.6" x2="36.43" y2="28.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff8fd"/>
+      <stop offset="1" stop-color="#f1f2f2"/>
+    </linearGradient>
+  </defs>
+  <g id="Weather_Icons" data-name="Weather Icons">
+    <g>
+      <g>
+        <path class="cls-4" d="M31.99,19.95c0,3.1-1.17,5.92-3.09,8.05H11.02c-1.92-2.13-3.09-4.95-3.09-8.05,0-6.64,5.39-12.02,12.03-12.02s12.03,5.38,12.03,12.02Z"/>
+        <path class="cls-2" d="M19.62,0h0c.36-.04.71.17.84.51l1.93,5.23c.19.51-.19,1.06-.74,1.07l-3.38.03c-.53,0-.91-.5-.77-1l1.45-5.25c.09-.31.35-.54.67-.58Z"/>
+        <g>
+          <path class="cls-2" d="M39.91,19.62h0c.04.36-.17.71-.51.84l-5.23,1.93c-.51.19-1.06-.19-1.07-.74l-.03-3.38c0-.53.5-.91,1-.77l5.25,1.45c.31.09.54.35.58.67Z"/>
+          <path class="cls-2" d="M0,19.62h0c-.04.36.17.71.51.84l5.23,1.93c.51.19,1.06-.19,1.07-.74l.03-3.38c0-.53-.5-.91-1-.77l-5.25,1.45c-.31.09-.54.35-.58.67Z"/>
+        </g>
+        <path class="cls-2" d="M6.09,5.61h0c-.29.23-.38.62-.23.95l2.33,5.06c.23.5.88.62,1.28.23l2.41-2.37c.38-.37.29-.99-.16-1.25l-4.74-2.69c-.28-.16-.63-.13-.88.07Z"/>
+        <path class="cls-2" d="M34.3,5.74h0c-.23-.29-.62-.38-.95-.23l-5.06,2.33c-.5.23-.62.88-.23,1.28l2.37,2.41c.37.38.99.29,1.25-.16l2.69-4.74c.16-.28.13-.63-.07-.88Z"/>
+      </g>
+      <rect class="cls-1" x="3.49" y="27.7" width="32.94" height="1.79"/>
+      <rect class="cls-3" x="3.49" y="32.38" width="32.94" height="1.79"/>
+      <rect class="cls-5" x="3.49" y="37.05" width="32.94" height="1.79"/>
+    </g>
+  </g>
+</svg>
