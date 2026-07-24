@@ -1,0 +1,456 @@
+/* ===========================
+   LARGE DESKTOP / 4K SCREENS
+   1440px and above
+=========================== */
+
+@media screen and (min-width: 1440px) {
+
+    .weather-container{
+        width:95%;
+        max-width:1728px;
+        margin:auto;
+    }
+
+}
+
+/* ===========================
+   DESKTOP / LARGE LAPTOP
+   1200px - 1439px
+=========================== */
+
+@media screen and (min-width:1200px) and (max-width:1439px){
+
+    .weather-container{
+        width:98%;
+        height:auto;
+    }
+
+    .weather-header{
+        gap:2rem;
+    }
+
+    .weather-search{
+        width:550px;
+    }
+
+    .weather-location{
+        width:320px;
+    }
+
+    .weather-top,
+    .weather-middle,
+    .weather-bottom{
+        width:900px;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:320px;
+    }
+
+    .overlay-card{
+        width:calc(100% - 180px);
+        left:120px;
+    }
+
+}
+
+/* ===========================
+   LAPTOP
+   992px - 1199px
+=========================== */
+
+@media screen and (min-width:992px) and (max-width:1199px){
+
+    .weather-container{
+        width:98%;
+        height:auto;
+    }
+
+    .weather-header{
+        gap:1rem;
+        flex-wrap:wrap;
+    }
+
+    .weather-search{
+        width:450px;
+    }
+
+    .weather-location{
+        width:280px;
+    }
+
+    .weather-display{
+        flex-direction:column;
+    }
+
+    .weather-top,
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-top{
+        gap:3rem;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+        flex-direction:row;
+        flex-wrap:wrap;
+        justify-content:space-between;
+        height:auto;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:300px;
+    }
+
+    .overlay-card{
+        width:85%;
+        left:90px;
+    }
+
+}
+
+/* ===========================
+   TABLET (Landscape)
+   768px - 991px
+=========================== */
+
+@media screen and (min-width:768px) and (max-width:991px){
+
+    .weather-container{
+        width:100%;
+        margin:0;
+        border-radius:0;
+        height:auto;
+    }
+
+    .weather-header{
+        flex-wrap:wrap;
+        gap:1rem;
+        justify-content:center;
+    }
+
+    .weather-search,
+    .weather-location{
+        width:100%;
+    }
+
+    .Combine-weather{
+        flex-direction:column;
+    }
+
+    .weather-wrapper{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:20px;
+    }
+
+    .weather-sidebar{
+        flex-direction:row;
+        width:100%;
+        height:70px;
+        margin:20px;
+        gap:2rem;
+    }
+
+    .weather-display{
+        flex-direction:column;
+    }
+
+    .weather-top{
+        flex-direction:column;
+        width:100%;
+        height:auto;
+        gap:2rem;
+        padding:20px 0;
+    }
+
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+        height:auto;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:100%;
+    }
+
+    .overlay-card{
+        width:90%;
+        left:5%;
+        top:170px;
+    }
+
+}
+
+/* ===========================
+   TABLET (Portrait)
+   600px - 767px
+=========================== */
+
+@media screen and (min-width:600px) and (max-width:767px){
+
+    .weather-container{
+        width:100%;
+        margin:0;
+        border-radius:0;
+        height:auto;
+    }
+
+    .weather-header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .weather-search,
+    .weather-location{
+        width:95%;
+    }
+
+    .Combine-weather{
+        flex-direction:column;
+    }
+
+    .weather-sidebar{
+        flex-direction:row;
+        width:95%;
+        height:70px;
+        margin:20px auto;
+        gap:20px;
+    }
+
+    .weather-display{
+        flex-direction:column;
+    }
+
+    .weather-top{
+        width:100%;
+        height:auto;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .maxelo-header{
+        font-size:80px;
+    }
+
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:100%;
+    }
+
+    .overlay-card{
+        width:94%;
+        left:3%;
+        top:180px;
+    }
+
+}
+
+/* ===========================
+   MOBILE (Large Phones)
+   480px - 599px
+=========================== */
+
+@media screen and (min-width:480px) and (max-width:599px){
+
+    body{
+        margin:0;
+    }
+
+    .weather-container{
+        width:100%;
+        margin:0;
+        border-radius:0;
+        height:auto;
+    }
+
+    .weather-header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .weather-search,
+    .weather-location{
+        width:95%;
+    }
+
+    .weather-sidebar{
+        flex-direction:row;
+        width:95%;
+        height:70px;
+        margin:15px auto;
+        gap:10px;
+    }
+
+    .weather-top{
+        flex-direction:column;
+        width:100%;
+        height:auto;
+        gap:20px;
+    }
+
+    .maxelo-header{
+        font-size:60px;
+    }
+
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:100%;
+    }
+
+    .overlay-card{
+        width:95%;
+        left:2.5%;
+        top:200px;
+    }
+
+}
+
+/* ===========================
+   MOBILE (Standard Phones)
+   360px - 479px
+=========================== */
+
+@media screen and (min-width:360px) and (max-width:479px){
+
+    .weather-header{
+        flex-direction:column;
+    }
+
+    .weather-search,
+    .weather-location{
+        width:95%;
+    }
+
+    .weather-sidebar{
+        flex-direction:row;
+        width:95%;
+        height:65px;
+        gap:5px;
+    }
+
+    .weather-top{
+        flex-direction:column;
+        width:100%;
+        height:auto;
+    }
+
+    .maxelo-header{
+        font-size:55px;
+    }
+
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:100%;
+    }
+
+    .overlay-card{
+        width:95%;
+        left:2.5%;
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+   Up to 359px
+=========================== */
+
+@media screen and (max-width:359px){
+
+    .weather-header{
+        flex-direction:column;
+    }
+
+    .weather-search,
+    .weather-location{
+        width:95%;
+    }
+
+    .weather-sidebar{
+        flex-direction:row;
+        width:95%;
+        height:60px;
+        gap:3px;
+    }
+
+    .weather-top{
+        flex-direction:column;
+        width:100%;
+        height:auto;
+    }
+
+    .maxelo-header{
+        font-size:45px;
+    }
+
+    .weather-middle,
+    .weather-bottom{
+        width:100%;
+    }
+
+    .weather-right-card{
+        position:static;
+        width:100%;
+    }
+
+    .comfort-card,
+    .wind-card,
+    #map{
+        width:100%;
+    }
+
+    .overlay-card{
+        width:96%;
+        left:2%;
+    }
+
+}
