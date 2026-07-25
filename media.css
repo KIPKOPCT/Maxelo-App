@@ -38,15 +38,104 @@
     }
 
     .weather-top,
-    .weather-middle,
     .weather-bottom{
         width:900px;
+    }
+
+    .weather-middle {
+        width:880px;  
     }
 
     .weather-right-card{
         position:static;
         width:320px;
     }
+
+    .maxelo-header{
+        font-size:75px;
+    }
+
+    .wear-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        right: 100px;
+        flex-direction: column;
+        width: 450px;
+        height: 150px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(50px);
+    } 
+    
+/**/
+    .weather-right-card {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 35px;
+    left: 1035px;
+    width: 300px;
+    height: 517px;
+    gap: 1rem;
+}
+
+
+.comfort-card {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(#D0E4FD, #D0E4FD) padding-box,linear-gradient(300deg, #4f83fd, #AED3FD) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 20px;
+    width: 270px;
+    height: 340px;
+    cursor: pointer;
+}
+
+.wind-card {
+    background: linear-gradient(#D0E4FD, #D0E4FD) padding-box,linear-gradient(300deg, #4f83fd, #AED3FD) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 20px;
+    width: 270px;
+    height: 300px; 
+    cursor: pointer;
+}
+
+.map-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#D0E4FD, #D0E4FD) padding-box,linear-gradient(300deg, #4f83fd, #AED3FD) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 20px;
+    width: 270px;
+    height: 300px; 
+}
+
+#map { 
+    border: 2px solid #529cf1;
+    width: 270px;
+    height: 205px;
+    border-radius: 20px; 
+    background: linear-gradient(#4f83fd, #4cc6ff) padding-box,linear-gradient(300deg, #4f83fd, #AED3FD) border-box;
+}
+
+.border-bottom {
+    width: 220px;
+    border-bottom: 1px #1C5AF0 solid;
+    margin-bottom: 10px;
+}
+
+.weather-cards {
+ display: flex;
+ flex-direction: column;
+ gap: 1rem;
+ margin-bottom: 15px;
+
+}
+/**/
+
 
     .overlay-card{
         width:calc(100% - 180px);
