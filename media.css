@@ -89,7 +89,7 @@
     border: 2.5px solid transparent;
     border-radius: 20px;
     width: 270px;
-    height: 340px;
+    height: 370px;
     cursor: pointer;
 }
 
@@ -116,7 +116,7 @@
 #map { 
     border: 2px solid #529cf1;
     width: 270px;
-    height: 205px;
+    height: 155px;
     border-radius: 20px; 
     background: linear-gradient(#4f83fd, #4cc6ff) padding-box,linear-gradient(300deg, #4f83fd, #AED3FD) border-box;
 }

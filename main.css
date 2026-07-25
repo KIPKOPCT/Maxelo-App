@@ -485,6 +485,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    background: linear-gradient(#1C5AF0, #529cf1) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box; 
     width: 140px;
     height: 150px; 
     border-radius: 10px;
@@ -498,7 +499,7 @@ body {
 
 
 .weather-middle-card:hover {
-    background: linear-gradient(#1C5AF0, #529cf1) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;    
+    background: linear-gradient( #529cf1, #1C5AF0) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;    
 }
 
 .card-time {
@@ -557,15 +558,15 @@ body {
     border-radius: 10px;
     text-align: center;
     transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.2s ease;
-    border: 0.8px solid transparent; 
-    background: linear-gradient(#D0E4FD, #AED3FD) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;
+    border: 0.8px solid transparent;
+    background: linear-gradient(#1C5AF0, #529cf1) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;  
     cursor: pointer;
     margin: 10px 10px;
 
 }
 
 .weather-bottom-card:hover {
-    background: linear-gradient(#1C5AF0, #529cf1) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;    
+    background: linear-gradient( #529cf1, #1C5AF0) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;
 }
 
 
