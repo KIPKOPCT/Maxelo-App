@@ -456,7 +456,7 @@
 .weather-display {
     position: relative;
     left: 130px;
-    margin-top: 200px;
+    margin-top: 150px;
 }
 
     .weather-header{
@@ -545,7 +545,7 @@
         height:100px;
         gap:18px;
         z-index: 3000;
-        box-shadow:  0 10px 20px rgba(115, 152, 158, 0.05), 0 2px 5px rgba(0, 0, 0, 2);
+        box-shadow:  0 30px 20px rgba(115, 152, 158, 0.05), 0 2px 5px rgba(0, 0, 0, 2);
     
     }
     .w-icons {
@@ -621,7 +621,80 @@
 
 
     /**/
-    .weather-top,
+    .weather-top{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction:column;
+        height:360px;
+        width:340px;
+        position: relative;
+        left: 102px;
+    }
+    .maxelo-group-one {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        position: relative;
+        top: 120px;
+   }
+
+   .maxelo-group-two {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 110px;
+
+}
+
+    .wear-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        right: 1px;
+        bottom: 110px;
+        flex-direction: column;
+        width: 320px;
+        height: 150px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(50px);
+    } 
+
+    .wear-card:hover {
+    width: 320px;
+    height: 150px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(50px);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.wear-umbrella {
+    display: flex;
+    align-items: center;
+    width: 180px;
+    height: 40px;
+    border-radius: 30px;
+    margin:5px;
+    gap: 0.5rem;
+}
+
+.wear-icons {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+    .maxelo-group-one img {
+    width: 100px;
+  }
+ 
+    .maxelo-header{
+        font-size:60px;
+    }
+
+    /*weather top end*/
+    
     .weather-bottom{
         display: flex;
         align-items: center;
@@ -633,32 +706,96 @@
         left: 102px;
     }
 
-    .weather-middle {
-        width:880px;  
-    }
+    /*weather-middle*/
+
+    .weather-middle{
+    display:flex;
+    flex-direction:row;
+    overflow-x:auto;
+    overflow-y:hidden;
+    gap:0px;
+    padding:2px;
+    width:880px;
+    height:153px;
+
+    background: linear-gradient(#D0E4FD, #D0E4FD) padding-box,
+    linear-gradient(45deg, #4f83fd, #AED3FD) border-box;
+
+    border:2.5px solid transparent;
+    border-radius:20px;
+
+    
+}
+
+
+
+.weather-middle::-webkit-scrollbar{
+    height:5px;
+
+}
+
+.weather-middle::-webkit-scrollbar-thumb{
+    background:#1C5AF0;
+    border-radius:10px;
+    display: none;
+}
+
+
+
+
+
+
+.weather-middle-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#1C5AF0, #529cf1) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box; 
+    width: 100px;
+    height: 150px; 
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.2s ease;
+    border: 0.8px solid transparent; 
+
+    cursor: default;
+    margin: 0px 2px;
+}
+
+
+.weather-middle-card:hover {
+    background: linear-gradient( #529cf1, #1C5AF0) padding-box, linear-gradient(135deg, #AED3FD, #598afc) border-box;    
+}
+
+.temp-icon  img{
+  width: 50px;
+}
+
+/**/
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     .weather-right-card{
         position:static;
         width:320px;
     }
 
-    .maxelo-header{
-        font-size:75px;
-    }
 
-    .wear-card {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        position: relative;
-        right: 100px;
-        flex-direction: column;
-        width: 450px;
-        height: 150px;
-        border-radius: 20px;
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(50px);
-    } 
+
+
     
     .weather-right-card {
     display: flex;
